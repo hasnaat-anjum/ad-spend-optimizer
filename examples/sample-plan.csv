@@ -1,0 +1,8 @@
+platform,campaign,classification,current_spend,proposed_spend,change,change_pct,expected_revenue,expected_profit,action,reason
+meta,Prospecting - Broad,scale,1000.00,1228.91,228.91,22.9,4778.28,682.41,increase budget,ROAS 4.00x beats target 3.00x with 50 conversions
+google,Search - Brand,scale,800.00,983.12,183.12,22.9,4300.45,737.06,increase budget,ROAS 4.50x beats target 3.00x with 60 conversions
+google,Search - Generic,cut,600.00,283.59,-316.41,-52.7,425.39,-113.44,pause or halve,ROAS 1.50x is well below break-even 2.50x
+meta,Retargeting - Cart,scale,500.00,614.45,114.45,22.9,3583.71,819.03,increase budget,ROAS 6.00x beats target 3.00x with 40 conversions
+tiktok,Spark - UGC,scale,400.00,491.56,91.56,22.9,1672.40,177.40,increase budget,ROAS 3.50x beats target 3.00x with 20 conversions
+tiktok,Spark - Old Creative,cut,300.00,0.00,-300.00,-100.0,0.00,0.00,pause or halve,$300.00 spent with zero conversions
+meta,Test - New Angle,insufficient-data,30.00,28.36,-1.64,-5.5,75.62,1.89,keep testing,spend $30.00 is below the $50 decision threshold

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ad-spend-optimizer/
+store.json
+store.json.bak
+*.tmp
+linkedin-banner.png

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ad Spend Report</title>
+<style>
+body{font-family:system-ui,Arial,sans-serif;margin:2rem;color:#14213d;background:#f7f9fc}
+h1{color:#0a1931} table{border-collapse:collapse;background:#fff;width:100%}
+th,td{border:1px solid #d7dee8;padding:.45rem .6rem;text-align:left;font-size:.92rem}
+th{background:#0a1931;color:#fff} .cards{display:flex;gap:1rem;flex-wrap:wrap}
+.card{background:#fff;border:1px solid #d7dee8;border-radius:8px;padding:1rem;min-width:150px}
+.card b{display:block;font-size:1.3rem;color:#0a1931}
+.badge{padding:.1rem .45rem;border-radius:999px;background:#e8edf5;font-size:.8rem}
+.badge.scale{background:#d7f2df} .badge.cut{background:#f9d7d7}
+.badge.watch{background:#fdeec9} .badge.keep{background:#dbeafe}
+</style></head><body>
+<h1>Ad Spend Report</h1>
+<div class="cards">
+<div class="card">Spend<b>$3,630.00</b></div>
+<div class="card">Revenue<b>$12,980.00</b></div>
+<div class="card">ROAS<b>3.58x</b>break-even 2.50x</div>
+<div class="card">Profit after ads<b>$1,562.00</b>at 40% margin</div>
+<div class="card">Wasted spend<b>$900.00</b></div>
+</div>
+<h2>Platform breakdown</h2>
+<table><tr><th>Platform</th><th>Campaigns</th><th>Spend</th><th>Revenue</th><th>ROAS</th><th>Profit</th></tr>
+<tr><td>meta</td><td>3</td><td>$1,530.00</td><td>$7,080.00</td><td>4.63x</td><td>$1,302.00</td></tr><tr><td>google</td><td>2</td><td>$1,400.00</td><td>$4,500.00</td><td>3.21x</td><td>$400.00</td></tr><tr><td>tiktok</td><td>2</td><td>$700.00</td><td>$1,400.00</td><td>2.00x</td><td>-$140.00</td></tr></table>
+<h2>Campaigns</h2>
+<table><tr><th>Campaign</th><th>Platform</th><th>Verdict</th><th>Spend</th><th>ROAS</th>
+<th>CPA</th><th>CTR</th><th>Profit</th><th>Why</th></tr>
+<tr><td>Prospecting - Broad</td><td>meta</td><td><span class='badge scale'>scale</span></td><td>$1,000.00</td><td>4.00x</td><td>$20.00</td><td>2.00%</td><td>$600.00</td><td>ROAS 4.00x beats target 3.00x with 50 conversions</td></tr><tr><td>Search - Brand</td><td>google</td><td><span class='badge scale'>scale</span></td><td>$800.00</td><td>4.50x</td><td>$13.33</td><td>6.00%</td><td>$640.00</td><td>ROAS 4.50x beats target 3.00x with 60 conversions</td></tr><tr><td>Search - Generic</td><td>google</td><td><span class='badge cut'>cut</span></td><td>$600.00</td><td>1.50x</td><td>$60.00</td><td>2.00%</td><td>-$240.00</td><td>ROAS 1.50x is well below break-even 2.50x</td></tr><tr><td>Retargeting - Cart</td><td>meta</td><td><span class='badge scale'>scale</span></td><td>$500.00</td><td>6.00x</td><td>$12.50</td><td>5.00%</td><td>$700.00</td><td>ROAS 6.00x beats target 3.00x with 40 conversions</td></tr><tr><td>Spark - UGC</td><td>tiktok</td><td><span class='badge scale'>scale</span></td><td>$400.00</td><td>3.50x</td><td>$20.00</td><td>2.00%</td><td>$160.00</td><td>ROAS 3.50x beats target 3.00x with 20 conversions</td></tr><tr><td>Spark - Old Creative</td><td>tiktok</td><td><span class='badge cut'>cut</span></td><td>$300.00</td><td>0.00x</td><td>n/a</td><td>1.00%</td><td>-$300.00</td><td>$300.00 spent with zero conversions</td></tr><tr><td>Test - New Angle</td><td>meta</td><td><span class='badge insufficient-data'>insufficient-data</span></td><td>$30.00</td><td>2.67x</td><td>$30.00</td><td>2.00%</td><td>$2.00</td><td>spend $30.00 is below the $50 decision threshold</td></tr></table>
+<h2>Ad fatigue watch</h2><ul><li><strong>Spark - Old Creative (tiktok):</strong> frequency 4.0 (&gt;= 3) with CTR 1.00% below account median 2.00%</li></ul>
+<h2>Alerts</h2><ul><li><strong>[critical] Losing money: Search - Generic (google)</strong> - ROAS 1.50x vs break-even 2.50x; profit -$240.00 on $600.00 spend.</li><li><strong>[critical] Zero conversions: Spark - Old Creative (tiktok)</strong> - $300.00 spent, no conversions. Pause or fix tracking/landing page.</li><li><strong>[warning] High wasted spend</strong> - $900.00 (25% of spend) sits in below break-even campaigns with enough data to judge.</li><li><strong>[warning] Possible ad fatigue: Spark - Old Creative (tiktok)</strong> - frequency 4.0 (&gt;= 3) with CTR 1.00% below account median 2.00%. Refresh creative or widen the audience.</li><li><strong>[info] Scale opportunity: Prospecting - Broad (meta)</strong> - ROAS 4.00x beats target 3.00x. Consider up to +30% budget, watching CPA as it scales.</li><li><strong>[info] Scale opportunity: Search - Brand (google)</strong> - ROAS 4.50x beats target 3.00x. Consider up to +30% budget, watching CPA as it scales.</li><li><strong>[info] Scale opportunity: Retargeting - Cart (meta)</strong> - ROAS 6.00x beats target 3.00x. Consider up to +30% budget, watching CPA as it scales.</li><li><strong>[info] Scale opportunity: Spark - UGC (tiktok)</strong> - ROAS 3.50x beats target 3.00x. Consider up to +30% budget, watching CPA as it scales.</li></ul>
+<p><em>Estimates from exported data; not a guarantee of future results.</em></p>
+</body></html>
